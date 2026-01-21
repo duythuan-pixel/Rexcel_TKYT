@@ -1,0 +1,49 @@
+═══════════════════════════════════════════════════════════════
+  HƯỚNG DẪN CHẠY ỨNG DỤNG DASHBOARD THỐNG KÊ TEN_THUOC - XM2
+═══════════════════════════════════════════════════════════════
+
+CÓ 3 CÁCH ĐỂ CHẠY ỨNG DỤNG:
+
+───────────────────────────────────────────────────────────────
+CÁCH 1: Chạy bằng file .bat (Đơn giản nhất - Khuyến nghị)
+───────────────────────────────────────────────────────────────
+1. Double-click vào file: run.bat
+2. Ứng dụng sẽ tự động mở trong trình duyệt
+
+───────────────────────────────────────────────────────────────
+CÁCH 2: Chạy bằng PowerShell
+───────────────────────────────────────────────────────────────
+1. Click chuột phải vào file: run.ps1
+2. Chọn "Run with PowerShell"
+3. Hoặc mở PowerShell và chạy: .\run.ps1
+
+───────────────────────────────────────────────────────────────
+CÁCH 3: Chạy bằng Python script
+───────────────────────────────────────────────────────────────
+1. Double-click vào file: run.py
+2. Hoặc mở Command Prompt và chạy: python run.py
+
+───────────────────────────────────────────────────────────────
+CÁCH 4: Chạy trực tiếp bằng Streamlit
+───────────────────────────────────────────────────────────────
+1. Mở Command Prompt hoặc PowerShell
+2. Di chuyển đến thư mục: cd d:\toolnhanh\dasbroah
+3. Chạy lệnh: streamlit run app.py
+
+═══════════════════════════════════════════════════════════════
+YÊU CẦU HỆ THỐNG:
+═══════════════════════════════════════════════════════════════
+
+✓ Python 3.7 trở lên
+✓ Các thư viện trong requirements.txt sẽ được tự động cài đặt
+
+═══════════════════════════════════════════════════════════════
+LƯU Ý:
+═══════════════════════════════════════════════════════════════
+
+• Ứng dụng sẽ chạy tại: http://localhost:8501
+• Để dừng ứng dụng: Nhấn Ctrl+C trong cửa sổ Command Prompt
+• File dữ liệu mặc định: XML_20260101000000-20260118235959.xlsx
+• Bạn có thể upload file Excel khác qua giao diện web
+
+═══════════════════════════════════════════════════════════════
